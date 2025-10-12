@@ -1,9 +1,9 @@
 import random
 
 def randomm():
-    s=random.randint(1,100)
+    s=random.randint(1,10)
     a=0
-    ma=100
+    ma=10
     
     print("i have a number in my mind between 1 to 100 guess it correctly in 7 attempts")
     
